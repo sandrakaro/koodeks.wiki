@@ -17,8 +17,8 @@ Autorite nimed: Ulyana Galimova, Sandra Karo.
 ## Projekti tegemise protsessi kirjeldus (erinevad etapid ja rühmaliikmete osalemine neis)  
 1. Koodide klass: kahendkoodi funktsionaalsus, kaheksandkoodi, kuueteistkümnendkoodi, ASCII koodi. Teeb: Sandra.  
 2. Main klass: koodi küsimine, töötlus sobivale kujule; koodi tüübi küsimine. Teeb: Sandra.  
-3. Kasutaja klass: sisselogimine, viimatise salvestamine. Teeb: Ulyana.  
-4. Main klass: sisselogimine. Teeb: Ulyana.  
+3. Kasutaja klass: sisselogimine, parooli räsi salvestamine, viimatise teisenduse salvestamine. Teeb: Ulyana.  
+4. Main klass: sisselogimise küsimine. Teeb: Ulyana.  
 
 ## Iga rühmaliikme panus (sh tehtud klassid/meetodid) ja ajakulu (orienteeruvalt)
 tba  

@@ -1,7 +1,5 @@
 # Tere tulemast Koodeksi wikisse!
 
-Koos programmiga (ja vajalike lisafailidega) tuleb esitada ka oma rühmatöö kirjeldus, kus peavad olema
-
 Autorite nimed: Ulyana Galimova, Sandra Karo.  
 
 ## Projekti põhjalik kirjeldus, kus on kirjas programmi eesmärk ja selgitus programmi üldisest tööst, vajadusel lühike kasutusjuhis.  

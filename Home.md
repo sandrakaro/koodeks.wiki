@@ -11,9 +11,9 @@ Autorite nimed: Ulyana Galimova, Sandra Karo.
 **Kasutusjuhis:** Programmi kävitamisel palutakse luua konto või logida sisse. Kui see on tehtud, saab hakata käsureale ilmuvate küsimuste vastusi sisestama.
 
 ## Iga klassi kohta eraldi selle eesmärk ja olulisemad meetodid
-**1. Kasutaja klass:** eesmärk on sisselogimine. Meetodid: get, klassimeetod looRasi(String), isendimeetod sisseloogimine(String, String), isendimeetod lisaTeisendus(String), isendimeetod salvestaFaili(), klassimeetod loeFailist(String, String).  
-**2. Koodide klass:** eesmärk vastava kümnendkoodi leidmine. Meetodid: get ja set, isendimeetod teisendaKümnendkoodi() (peamiselt kasutusel teisenda(int) funktsiooni lihtsustamiseks), isendimeetod teisenda(int) (teisendab arvu kasutaja valitud kodeeringusse, mille tähis on meetodi parameeter).  
-**3. Main klass:** sisselogimise ja koodide küsimine. Main meetod.  
+1. **Kasutaja klass:** eesmärk on sisselogimine. Meetodid: get, klassimeetod looRasi(String), isendimeetod sisseloogimine(String, String), isendimeetod lisaTeisendus(String), isendimeetod salvestaFaili(), klassimeetod loeFailist(String, String).  
+2. **Koodide klass:** eesmärk vastava kümnendkoodi leidmine. Meetodid: get ja set, isendimeetod teisendaKümnendkoodi() (peamiselt kasutusel teisenda(int) funktsiooni lihtsustamiseks), isendimeetod teisenda(int) (teisendab arvu kasutaja valitud kodeeringusse, mille tähis on meetodi parameeter).  
+3. **Main klass:** sisselogimise ja koodide küsimine. Main meetod.  
 
 ## Projekti tegemise protsessi kirjeldus (erinevad etapid ja rühmaliikmete osalemine neis)  
 Projekti loomise protsessi etapid olid seotud loodud klassidega. Alguspunktiks oli koodide klass ja selle testklass, sealt edasi Main klass, siis kasutaja klass ja selle testklass, funktsionaalsuste lisamine Main klassi ning hiljem veel viimistlemine ja tervikuks ühendamine.  

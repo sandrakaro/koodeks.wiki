@@ -3,8 +3,11 @@
 Autorite nimed: Ulyana Galimova, Sandra Karo.  
 
 ## Projekti põhjalik kirjeldus, kus on kirjas programmi eesmärk ja selgitus programmi üldisest tööst, vajadusel lühike kasutusjuhis.  
-**Eesmärk:** võimaldada kasutajal, kes on sisse loginud, teisendada numbreid kahend-, kaheksand- kuueteistkümnend- ja kümnendkoodist omavahel.
+  
+**Eesmärk:** võimaldada kasutajal, kes on sisse loginud, teisendada numbreid kahend-, kaheksand- kuueteistkümnend- ja kümnendkoodist omavahel.  
+  
 **Selgitus:** programm küsib kasutaja sisselogimistunnuseid, registreerib talle konto / logib sisse ning hakkab küsima koode, mida teisendada, nende tüüpi ning salvestab viimati teisendatud koodi. Programm võimaldab hiljem uuesti sisse logida.  
+  
 **Kasutusjuhis:** Programmi kävitamisel palutakse luua konto või logida sisse. Kui see on tehtud, saab hakata käsureale ilmuvate küsimuste vastusi sisestama.
 
 ## Iga klassi kohta eraldi selle eesmärk ja olulisemad meetodid
@@ -31,7 +34,9 @@ Oleks hea, kui kohe projekti alguses oleksid olnud olemas teadmised liidestest j
 
 ## Hinnang oma töö lõpptulemusele (millega saite hästi hakkama ja mis vajab arendamist)  
 **Hinnang lõpptulemusele:** oleme tulemusega esimeses etapis vägagi rahul, kuid näeme kindlasti kohti, kus programmi palju paremaks saaks teha.  
+  
 **Saavutused:** kõikides kodeeringutes koodide omavaheline teisendamine võimaldatud, leidsime üles erinevaid erijuhte, mille puhul *error handling*'ut parandada, kasutaja konto ei kao programmi sulgemisel, kasutaja näeb oma viimati tehtud teisendust.  
+  
 **Asjad, mida saab veel arendada:** komakohtadega arvude funktsionaalsus, koodi klassi eraldamine algtüübi (ehk algkodeeringu) järgi ning selleks liidese lisamine, ASCII koodi funktsionaalsus, GUI.  
 
 ## Selgitus ja/või näited, kuidas programmi osi eraldi ja programmi tervikuna testisite ehk kuidas veendusite, et programm töötab korrektselt  

@@ -27,7 +27,7 @@ Projekti loomise protsessi etapid olid seotud loodud klassidega. Alguspunktiks o
 ## Iga rühmaliikme panus (sh tehtud klassid/meetodid) ja ajakulu (orienteeruvalt)
 Tehtud klassid ja meetodid on mainitud eelolevas protsessi kirjelduses. Ajakulu:  
 Sandra – kokku ligikaudu 30 h.  
-Ulyana – ...  
+Ulyana – kokku ligikaudu 20 h.  
 
 ## Tegemise mured (nt millistest teadmistest/oskustest tundsite projekti tegemisel puudust)  
 Oleks hea, kui kohe projekti alguses oleksid olnud olemas teadmised liidestest ja ehk ka pärilusest, aga võimalik, et see oleks tol hetkel veidi segane olnud. Lisaks oleks võinud olla rohkem juttu erinditest ja nende loomisest ning sellest, millal tasub neid kasutada ja millal lihtsalt if-lausega lahendada.  

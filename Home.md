@@ -14,6 +14,7 @@ Autorite nimed: Ulyana Galimova, Sandra Karo.
 
 ## Projekti tegemise protsessi kirjeldus (erinevad etapid ja rühmaliikmete osalemine neis)  
 Projekti loomise protsessi etapid olid seotud loodud klassidega. Alguspunktiks oli koodide klass ja selle testklass, sealt edasi Main klass, siis kasutaja klass ja selle testklass, funktsionaalsuste lisamine Main klassi ning hiljem veel viimistlemine ja tervikuks ühendamine.  
+
 0. Repo loomine, wiki loomine. Tegija: Sandra.  
 1. Koodide klass: kahendkoodi funktsionaalsus, kaheksandkoodi, kuueteistkümnendkoodi, kümnendkoodi, testklassis meetodite testimine. Tegija: Sandra.  
 2. Main klass: koodide järjepidev küsimine, töötlus sobivale kujule; koodi tüübi küsimine, tulemuse väljastamine. Tegija: Sandra.  

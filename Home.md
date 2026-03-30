@@ -3,7 +3,7 @@
 Autorite nimed: Ulyana Galimova, Sandra Karo.  
 
 ## Projekti põhjalik kirjeldus, kus on kirjas programmi eesmärk ja selgitus programmi üldisest tööst, vajadusel lühike kasutusjuhis.  
-**Eesmärk:** võimaldada kasutajal, kes on sisse loginud, teisendada numbreid kahend-, kaheksand- ja kuueteistkümnendkoodist kümnendkoodi.
+**Eesmärk:** võimaldada kasutajal, kes on sisse loginud, teisendada numbreid kahend-, kaheksand- kuueteistkümnend- ja kümnendkoodist omavahel.
 **Selgitus:** programm küsib kasutaja sisselogimistunnuseid, registreerib talle konto / logib sisse ning hakkab küsima koode, mida teisendada, nende tüüpi ning salvestab viimati teisendatud koodi. Programm võimaldab hiljem uuesti sisse logida.
 **Kasutusjuhis:** Programmi kävitamisel palutakse luua konto või logida sisse. Kui see on tehtud, saab hakata käsureale ilmuvate küsimuste vastusi sisestama.
 

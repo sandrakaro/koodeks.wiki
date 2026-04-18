@@ -12,7 +12,7 @@ Autorite nimed: Ulyana Galimova, Sandra Karo.
 
 ## Iga klassi kohta eraldi selle eesmärk ja olulisemad meetodid
 1. **Kasutaja klass:** eesmärk on sisselogimine. Meetodid: get, klassimeetod looRasi(String), isendimeetod sisseloogimine(String, String), isendimeetod lisaTeisendus(String), isendimeetod salvestaFaili(), klassimeetod loeFailist(String, String).  
-2. **Koodide klass:** eesmärk vastava kümnendkoodi leidmine. Meetodid: get ja set, isendimeetod teisendaKümnendkoodi() (peamiselt kasutusel teisenda(int) funktsiooni lihtsustamiseks), isendimeetod teisenda(int) (teisendab arvu kasutaja valitud kodeeringusse, mille tähis on meetodi parameeter).  
+2. **Koodide klass:** eesmärk vastavasse kodeeringusse teisendamine. Meetodid: get ja set, isendimeetod teisendaKümnendkoodi() (peamiselt kasutusel teisenda(int) funktsiooni lihtsustamiseks), isendimeetod teisenda(int) (teisendab arvu kasutaja valitud kodeeringusse, mille tähis on meetodi parameeter).  
 3. **Main klass:** sisselogimise ja koodide küsimine. Main meetod.  
 
 ## Projekti tegemise protsessi kirjeldus (erinevad etapid ja rühmaliikmete osalemine neis)  

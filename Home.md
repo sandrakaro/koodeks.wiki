@@ -18,12 +18,12 @@ Autorite nimed: Ulyana Galimova, Sandra Karo.
 3. **Main klass:** sisselogimise ja koodide küsimine. Main meetod.  
 
 **---Teine etapp**  
-1. **MainApp**
-2. **AlgneVaade**
-3. **KasutajaVaade**
-4. **KoodVaade
-5. RegVaade
-6. Stiil
+1. **MainApp:** eesmärk on programmi käivitamine. Start(Stage) meetod.  
+2. **AlgneVaade:** programmi käivitamisel näidatav vaade. Show meetod.  
+3. **RegVaade:** kasutajaks registreerimise vaade. Show meetod.  
+4. **KasutajaVaade:** sisselogimise vaade. Show meetod.  
+5. **KoodVaade:** koodide/arvude sisestamise vaade. Show meetod, looInputRida(String,Node) abimeetod.  
+6. **Stiil:** vaadetele stiili/kujunduse lisamine. Meetodid lisaTaust(Pane), pealkirjaStiil(Label), kirjelduseStiil(Label), koodStiil(Label), nuppudeStiil(Button), nupuTagasiStiil(Button).  
 
 ## Projekti tegemise protsessi kirjeldus (erinevad etapid ja rühmaliikmete osalemine neis)  
 Projekti loomise protsessi etapid olid seotud loodud klassidega. Alguspunktiks oli koodide klass ja selle testklass, sealt edasi Main klass, siis kasutaja klass ja selle testklass, funktsionaalsuste lisamine Main klassi ning hiljem veel viimistlemine ja tervikuks ühendamine.  

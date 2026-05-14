@@ -39,9 +39,9 @@ Projekti loomise protsessi etapid olid seotud loodud klassidega. Alguspunktiks o
 **---Teine etapp**  
 Teise etapi alguspunktiks oli eelmise etapi paranduste sisseviimine ning JavaFX projekti loomine. Seejärel GUI loomine ja komakohtadega arvude käsitlemine. Järgmine osa oli GUI-st tuleva sisendi töötlemine ning koodi ümbervormistamine vastavalt uutele vajadustele. Viimane osa oli testimine ja silumine ning erindikäsitluse viimistlemine.  
 
-1\. Projekti muutmine JavaFX projektiks, komakohtadega arvude funktsionaalsus, wiki täiendamine. Tegija: Sandra.  
-2\. GUI klassid: graafilise liidese loomine ja kujundus, tekstikastid kasutaja sisestusteks. Tegija: Ulyana.  
-3\. GUI klasside funktsionaalsused: saadud sisestuse töötlemine, erindite rakendamine. Tegija: Sandra.  
+0\. Projekti muutmine JavaFX projektiks, komakohtadega arvude funktsionaalsus, wiki täiendamine. Tegija: Sandra.  
+1\. GUI klassid: graafilise liidese loomine ja kujundus, tekstikastid kasutaja sisestusteks. Tegija: Ulyana.  
+2\. GUI klasside funktsionaalsused: saadud sisestuse töötlemine, erindite rakendamine. Tegija: Sandra.  
 
 ## Tehisintellekti kasutamise kirjeldus (milleks ja kuidas seda kasutati (kui seda kasutati), milliseid tööriistu kasutati ning milline osa lahendusest on tehisintellekti abil loodud)
 tba  

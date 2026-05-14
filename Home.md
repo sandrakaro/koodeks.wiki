@@ -26,9 +26,10 @@ Autorite nimed: Ulyana Galimova, Sandra Karo.
 6. **Stiil:** vaadetele stiili/kujunduse lisamine. Meetodid lisaTaust(Pane), pealkirjaStiil(Label), kirjelduseStiil(Label), koodStiil(Label), nuppudeStiil(Button), nupuTagasiStiil(Button).  
 
 ## Projekti tegemise protsessi kirjeldus (erinevad etapid ja rühmaliikmete osalemine neis)  
-Projekti loomise protsessi etapid olid seotud loodud klassidega. Alguspunktiks oli koodide klass ja selle testklass, sealt edasi Main klass, siis kasutaja klass ja selle testklass, funktsionaalsuste lisamine Main klassi ning hiljem veel viimistlemine ja tervikuks ühendamine.  
 
 **---Esimene etapp**  
+Projekti loomise protsessi etapid olid seotud loodud klassidega. Alguspunktiks oli koodide klass ja selle testklass, sealt edasi Main klass, siis kasutaja klass ja selle testklass, funktsionaalsuste lisamine Main klassi ning hiljem veel viimistlemine ja tervikuks ühendamine.  
+
 0\. Repo loomine, wiki loomine. Tegija: Sandra.  
 1\. Koodide klass: kahendkoodi funktsionaalsus, kaheksandkoodi, kuueteistkümnendkoodi, kümnendkoodi, testklassis meetodite testimine. Tegija: Sandra.  
 2\. Main klass: koodide järjepidev küsimine, töötlus sobivale kujule; koodi tüübi küsimine, tulemuse väljastamine. Tegija: Sandra.  
@@ -36,6 +37,8 @@ Projekti loomise protsessi etapid olid seotud loodud klassidega. Alguspunktiks o
 4\. Main klass: sisselogimise küsimine, teisenduse salvestamine. Tegija: Ulyana.  
 
 **---Teine etapp**  
+Teise etapi alguspunktiks oli eelmise etapi paranduste sisseviimine ning JavaFX projekti loomine. Seejärel GUI loomine ja komakohtadega arvude käsitlemine. Järgmine osa oli GUI-st tuleva sisendi töötlemine ning koodi ümbervormistamine vastavalt uutele vajadustele. Viimane osa oli testimine ja silumine ning erindikäsitluse viimistlemine.  
+
 0\. Projekti muutmine JavaFX projektiks, komakohtadega arvude funktsionaalsus, wiki täiendamine. Tegija: Sandra.  
 1\. GUI klassid: graafilise liidese loomine ja kujundus, tekstikastid kasutaja sisestusteks. Tegija: Ulyana.  
 3\. GUI klasside funktsionaalsused: saadud sisestuse töötlemine, erindite rakendamine. Tegija: Sandra.  
@@ -85,4 +88,4 @@ Teise etapi jooksul ei olnud üldiselt millestki puudus. Võibolla oleks erindit
 Klasside Kood ja Kasutaja testimiseks lõime testklassid, mida jooksvalt muutsime, et erinevaid klassi meetodeid/osi erinevatel juhtudel testida. Lisaks testisime main klassi konto loomisega, erinevate väärtustega, suvalise ebasobiva sisendiga jms ning kohandasime ja testisime uuesti, kuni kõik probleemsed kohad said lahendatud.
 
 **---Teine etapp**  
-tba
+Testisime erinevate kasutajate loomist ning nende tegevuste faili logimist, samuti vaadete korrektset muutumist kasutaja tegevuste järgi. Lisaks testisime igas vaates erinevaid mittesobivaid sisendeid (nt tühi kasutajanimi, vale kodeering) ja erindi tekkimise olukordi. Testisime ka erineva pikkusega arve, mõlemat koma varianti jms. Täiendasime vajadusel programmi ning testisime veelkord.

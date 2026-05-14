@@ -44,7 +44,7 @@ Teise etapi alguspunktiks oli eelmise etapi paranduste sisseviimine ning JavaFX 
 2\. GUI klasside funktsionaalsused: saadud sisestuse töötlemine, erindite rakendamine. Tegija: Sandra.  
 
 ## Tehisintellekti kasutamise kirjeldus (milleks ja kuidas seda kasutati (kui seda kasutati), milliseid tööriistu kasutati ning milline osa lahendusest on tehisintellekti abil loodud)
-tba  
+Projekti arendamisel kasutati tehisintellekti tööriista Gemini. AI abi kasutati näiteks Alert teavituste loomiseks ning kasutajaliidese kujundamisel, rakendades Region ja setHgrow meetodit elementide vahede reguleerimiseks HBox-is. Lisaks oli tehisintellektist kasu koodis esinenud vigade kiiremaks leidmiseks.  
 
 ## Iga rühmaliikme panus (sh tehtud klassid/meetodid) ja ajakulu (orienteeruvalt)
 Tehtud klassid ja meetodid on mainitud eelolevas protsessi kirjelduses.
@@ -55,7 +55,7 @@ Ulyana – kokku ligikaudu 20 h.
 
 Teise etapi ajakulu:  
 Sandra – kokku ligikaudu 20 h.  
-Ulyana – kokku ligikaudu ... h.  
+Ulyana – kokku ligikaudu 30 h.  
 
 ## Tegemise mured (nt millistest teadmistest/oskustest tundsite projekti tegemisel puudust)  
 
